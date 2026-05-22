@@ -1,0 +1,235 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\dao\\usuariodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\dao\\usuariodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\dao\\conexaodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\dao\\conexaodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\view\\telacad.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\view\\telacad.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\view\\telacad.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\view\\telacad.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\view\\telalogin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\view\\telalogin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\view\\telamain.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\view\\telamain.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\view\\telalogin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\view\\telalogin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\view\\telamain.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\view\\telamain.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\gui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\gui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|c:\\users\\pichau\\onedrive\\desktop\\projgui#\\gui\\gui\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36600325-0560-EFB1-C079-4E957C39FC52}|gui\\gui.csproj|solutionrelative:gui\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TelaCad.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaCad.xaml.cs",
+              "RelativeDocumentMoniker": "gui\\view\\TelaCad.xaml.cs",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaCad.xaml.cs",
+              "RelativeToolTip": "gui\\view\\TelaCad.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwDgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T02:28:58.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\DAO\\UsuarioDAO.cs",
+              "RelativeDocumentMoniker": "gui\\DAO\\UsuarioDAO.cs",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\DAO\\UsuarioDAO.cs",
+              "RelativeToolTip": "gui\\DAO\\UsuarioDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:27:43.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TelaLogin.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaLogin.xaml.cs",
+              "RelativeDocumentMoniker": "gui\\view\\TelaLogin.xaml.cs",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaLogin.xaml.cs",
+              "RelativeToolTip": "gui\\view\\TelaLogin.xaml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAmwDkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:41:49.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TelaLogin.xaml",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaLogin.xaml",
+              "RelativeDocumentMoniker": "gui\\view\\TelaLogin.xaml",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaLogin.xaml",
+              "RelativeToolTip": "gui\\view\\TelaLogin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-21T23:41:50.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TelaCad.xaml",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaCad.xaml",
+              "RelativeDocumentMoniker": "gui\\view\\TelaCad.xaml",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaCad.xaml",
+              "RelativeToolTip": "gui\\view\\TelaCad.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-22T02:12:37.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConexaoDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\DAO\\ConexaoDAO.cs",
+              "RelativeDocumentMoniker": "gui\\DAO\\ConexaoDAO.cs",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\DAO\\ConexaoDAO.cs",
+              "RelativeToolTip": "gui\\DAO\\ConexaoDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:01:53.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\DTO\\UsuarioDTO.cs",
+              "RelativeDocumentMoniker": "gui\\DTO\\UsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\DTO\\UsuarioDTO.cs",
+              "RelativeToolTip": "gui\\DTO\\UsuarioDTO.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAApwAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:24:59.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TelaMain.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaMain.xaml.cs",
+              "RelativeDocumentMoniker": "gui\\view\\TelaMain.xaml.cs",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaMain.xaml.cs",
+              "RelativeToolTip": "gui\\view\\TelaMain.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwC8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T01:33:40.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TelaMain.xaml",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaMain.xaml",
+              "RelativeDocumentMoniker": "gui\\view\\TelaMain.xaml",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\view\\TelaMain.xaml",
+              "RelativeToolTip": "gui\\view\\TelaMain.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-22T01:42:41.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAgVAAAAAAAAAAApwBQVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-05-22T01:47:19.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\App.xaml",
+              "RelativeDocumentMoniker": "gui\\App.xaml",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\App.xaml",
+              "RelativeToolTip": "gui\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-21T23:42:42.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "gui\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\AssemblyInfo.cs",
+              "RelativeToolTip": "gui\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:43:04.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "gui.csproj",
+              "DocumentMoniker": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\gui.csproj",
+              "RelativeDocumentMoniker": "gui\\gui.csproj",
+              "ToolTip": "C:\\Users\\Pichau\\OneDrive\\Desktop\\ProjGUI#\\gui\\gui\\gui.csproj",
+              "RelativeToolTip": "gui\\gui.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-21T23:56:28.629Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

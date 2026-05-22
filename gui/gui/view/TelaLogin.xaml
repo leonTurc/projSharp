@@ -1,0 +1,18 @@
+﻿<Window x:Class="gui.view.TelaLog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:gui"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Label Content="Olá mundo" HorizontalAlignment="Center" Margin="0,27,0,0" VerticalAlignment="Top" FontSize="32"/>
+        <TextBox x:Name="txtLog" HorizontalAlignment="Left" Margin="124,151,0,0" TextWrapping="Wrap" Text="login" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="txtPass" HorizontalAlignment="Left" Margin="124,199,0,0" TextWrapping="Wrap" Text="senha" VerticalAlignment="Top" Width="120"/>
+        <Button Content="Logar" Name="btnLog" HorizontalAlignment="Left" Margin="150,271,0,0" VerticalAlignment="Top" Click="Logar"/>
+        
+        
+
+    </Grid>
+</Window>
