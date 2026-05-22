@@ -9,7 +9,7 @@ namespace gui.DAO
             "Server=localhost;" +
             "Database= bancosharp;" +
             "User=root;" +
-            "Password= INSIRA SUA SENHA;" + //INSIRA A SENHA DO SEU DB AQUI
+            "Password= 080108leo;" + //INSIRA A SENHA DO SEU DB AQUI
             "Port=3306;";
 
         public MySqlConnection GetConnection()

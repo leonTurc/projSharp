@@ -46,7 +46,7 @@ namespace gui.DAO
             }
         }
 
-        public void Cadastrar(UsuarioDTO dto)
+        public bool Cadastrar(UsuarioDTO dto)
         {
             try
             {
@@ -64,16 +64,20 @@ namespace gui.DAO
                 if (go > 0)
                 {
                     MessageBox.Show("Usuario cadastrado com sucesso!");
+                    return true;
                 }
+                return false;
             } catch (Exception ex)
             {
                 if (ex.Message.Contains("usuario.login_UNIQUE"))
                 {
                     MessageBox.Show("erro ao cadastrar: este login ja existe");
+                    return false;
                 }
                 else
                 {
                     MessageBox.Show("erro ao cadastrar: " + ex.Message);
+                    return false;
                 }
             }
         }

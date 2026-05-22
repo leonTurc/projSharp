@@ -54,7 +54,13 @@ namespace gui.view
 
                 UsuarioDAO dao = new UsuarioDAO();
 
-                dao.Cadastrar(dto);
+               if(dao.Cadastrar(dto))
+                {
+                    txtLog.Clear();
+                    txtPass.Clear();
+                    txtNome.Clear();
+                }
+                
             }
         }
     }

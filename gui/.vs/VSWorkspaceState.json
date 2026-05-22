@@ -1,9 +1,8 @@
 {
   "ExpandedNodes": [
     "",
-    "\\gui",
     "\\gui\\DAO"
   ],
-  "SelectedNode": "\\gui\\DAO\\ConexaoDAO.cs",
+  "SelectedNode": "\\gui.slnx",
   "PreviewInSolutionExplorer": false
 }
